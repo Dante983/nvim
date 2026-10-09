@@ -30,6 +30,7 @@ map("n", "<A-j>",          ":m .+1<CR>==", { desc = "Move line down" })
 map("n", "<A-k>",          ":m .-2<CR>==", { desc = "Move line up" })
 map("v", "<A-j>",          ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
 map("v", "<A-k>",          ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
+map("n", "<Esc>", "<cmd>nohlsearch<cr>", { desc = "Clear Highlight", silent = true })
 
 -- Buffers
 map("n", "<leader>bn", ":bnext<CR>",     { desc = "Next buffer" })
