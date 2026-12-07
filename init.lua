@@ -45,6 +45,8 @@ require("plugins.mini")
 require("plugins.git")
 require("plugins.terminal")
 require("plugins.mason")
+require("esp32").setup()
+require('render-markdown').setup({})
 
 -- ── LSP (last: needs blink.cmp and efmls-configs loaded first) ───────────────
 
