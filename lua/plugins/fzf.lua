@@ -1,5 +1,6 @@
 -- fzf-lua setup + keymaps
 
+require("colorizer").setup()
 require("fzf-lua").setup({
 	oldfiles = {
 		prompt                  = "History❯ ",

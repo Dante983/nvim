@@ -1,5 +1,6 @@
 -- nvim-treesitter setup
 -- Installs missing parsers on startup; activates highlighting per FileType.
+--
 
 local parsers = {
 	"bash", "c", "cpp", "css", "go", "html",

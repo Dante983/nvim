@@ -5,6 +5,7 @@ vim.pack.add({
 	-- ── Omarchy theme colorschemes ──────────────────────────────────────
 	-- aether.nvim is used for themes that don't ship a dedicated neovim.lua
 	{ src = "https://github.com/bjarneo/aether.nvim", branch = "v3" },
+    "https://github.com/norcalli/nvim-colorizer.lua",
 	-- Named colorschemes for each stock omarchy theme
 	"https://github.com/catppuccin/nvim",
 	"https://github.com/neanias/everforest-nvim",
@@ -59,6 +60,7 @@ vim.pack.add({
 
 	-- ── Git ──────────────────────────────────────────────────────────────
 	"https://github.com/NeogitOrg/neogit",
+    "https://github.com/FabijanZulj/blame.nvim",
 
 	-- ── Navigation ───────────────────────────────────────────────────────
 	"https://github.com/christoomey/vim-tmux-navigator",

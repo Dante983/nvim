@@ -31,3 +31,9 @@ end, { desc = "Git blame / show" })
 require("neogit").setup()
 
 map("n", "<leader>gg", "<cmd>Neogit<cr>", { desc = "Open Neogit" })
+
+-- -- git blame -----------------------------------------------------------------
+
+require("blame").setup()
+
+map("n", "<leader>gb", "<cmd>BlameToggle window<cr>", { desc = "Open git blame" })
