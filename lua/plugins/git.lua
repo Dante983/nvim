@@ -26,6 +26,10 @@ map("n", "<leader>hb", function()
 	require("mini.git").show_at_cursor()
 end, { desc = "Git blame / show" })
 
+map("n", "<leader>gr", "gHgh", {
+  remap = true,
+  desc = "Reset hunk",
+})
 -- ── neogit ───────────────────────────────────────────────────────────────────
 
 require("neogit").setup()
